@@ -1,0 +1,58 @@
+[
+    {
+        "title": "Horry potter",
+        "author": "J.K. Rowling",
+        "price": 200.0,
+        "stock": 20,
+        "id": 2
+    },
+    {
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "price": 300.0,
+        "stock": 10,
+        "id": 3
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "price": 400.0,
+        "stock": 20,
+        "id": 4
+    },
+    {
+        "title": "The Silent Patient",
+        "author": "Alex Michaelides",
+        "price": 300.0,
+        "stock": 25,
+        "id": 5
+    },
+    {
+        "title": "Bhagavad Gita",
+        "author": "Vyasa / Swami Prabhupada",
+        "price": 200.0,
+        "stock": 100,
+        "id": 6
+    },
+    {
+        "title": "Ramayana",
+        "author": "Valmiki / C. Rajagopalachari",
+        "price": 250.0,
+        "stock": 40,
+        "id": 7
+    },
+    {
+        "title": "Mahabharata",
+        "author": "Vyasa / C. Rajagopalachari",
+        "price": 500.0,
+        "stock": 85,
+        "id": 8
+    },
+    {
+        "title": "Autobiography of a Yogi",
+        "author": "Paramahansa Yogananda",
+        "price": 300.0,
+        "stock": 50,
+        "id": 9
+    }
+]
